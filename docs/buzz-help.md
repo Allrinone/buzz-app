@@ -1193,6 +1193,11 @@ the decision; agents can read recent decisions with `smart_routing_log`.
   signing secret or delete it. The **Webhooks** button in a channel's header
   chooses which integrations post there and filters them. Both need Buzz
   desktop, and creating a webhook needs the community to have a sign-in server.
+  Where **Buildkite** is available, add the webhook URL in Buildkite, enable
+  HMAC signatures and select only `build.finished`. Save the webhook token
+  as the signing secret in Buzz. To finish later, reopen the webhook and
+  choose **Reset secret**. Subscribe a channel and complete a build to see
+  its status, pipeline, build number and branch.
 
 ## Troubleshooting
 
